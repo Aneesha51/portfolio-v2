@@ -141,7 +141,7 @@ export default function Home() {
                 <div className="float relative">
                   <div className="neon absolute inset-0 rounded-full blur-2xl opacity-50" />
                   <div className="neon relative rounded-full p-[3px]">
-                    <Image src="/aneesha.jpg" alt="Aneesha Ashwari Rangan" width={600} height={600} priority className="rounded-full w-full aspect-square object-cover" />
+                    <Image src="/Aneesha.jpeg" alt="Aneesha Ashwari Rangan" width={600} height={600} priority className="rounded-full w-full aspect-square object-cover" />
                   </div>
                   <span className="wave-hand absolute -bottom-1 right-0 sm:-right-2 text-4xl sm:text-5xl select-none" aria-hidden="true">👋</span>
                 </div>
