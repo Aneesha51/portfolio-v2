@@ -2,6 +2,9 @@
 
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
+import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
 
 /* ---------- Content: edit text here, not in the markup ---------- */
 const WORDS = ['web apps', 'mobile apps', 'Java systems', 'clean interfaces'];
@@ -106,7 +109,7 @@ export default function Home() {
             <li><a className="hover:text-white transition-colors" href="#projects">Projects</a></li>
             <li><a className="hover:text-white transition-colors" href="https://www.dropbox.com/scl/fi/xo1emy32j5cpaoo2ws7cf/Aneesha_Rangan_CV-2026.pdf?rlkey=bah4vmjti7p1yr38iq4ibrykn&st=4ye83duc&dl=0" target='_blank'>Cv</a></li>
           </ul>
-          <a href="#contact" className="b-edge border text-sm px-4 py-1.5 rounded-full hover:border-cyan-400 transition-colors">Contact</a>
+          <a href="#contact" className="b-edge border text-sm px-4 py-1.5 rounded-full btn-ghost">Contact</a>
         </nav>
       </header>
 
@@ -239,9 +242,43 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="b-edge c-mist border-t py-8 text-center text-sm">
-        &copy; <span suppressHydrationWarning>{new Date().getFullYear()}</span> Aneesha Ashwari Rangan
-      </footer>
+      <footer className="b-edge c-mist border-t py-8 text-sm">
+  <div className="mx-auto flex max-w-7xl flex-col items-center 
+                  justify-between gap-4 px-6 md:flex-row">
+
+    {/* Copyright */}
+    <div className="text-center md:text-left">
+      &copy;{" "}
+      <span suppressHydrationWarning>
+        {new Date().getFullYear()}
+      </span>{" "}
+      Aneesha Ashwari Rangan. All rights reserved.
+    </div>
+
+    {/* Social Links */}
+    <div className="flex items-center justify-center gap-6">
+      <a
+        href="https://github.com/Aneesha51"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="transition-colors duration-300 hover:text-[#22D3EE]"
+      >
+       <FontAwesomeIcon icon={faGithub} size="2x" />
+      </a>
+
+      <a
+        href="https://www.linkedin.com/in/aneesha-rangan-41b171196/"
+        target='_blank'
+        
+        className="transition-colors duration-300 hover:text-[#22D3EE]"
+      >
+        <FontAwesomeIcon icon={faLinkedin} size="2x" />
+      </a>
+
+    </div>
+
+  </div>
+</footer>
     </>
   );
 }

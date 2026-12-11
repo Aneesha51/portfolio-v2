@@ -1,5 +1,9 @@
 import { Inter, Space_Grotesk, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
+import { config } from "@fortawesome/fontawesome-svg-core";
+import "@fortawesome/fontawesome-svg-core/styles.css";
+
+config.autoAddCss = false;
 
 // Fonts are loaded by Next.js and exposed as CSS variables used in globals.css
 const inter = Inter({ subsets: ['latin'], variable: '--font-body' });
