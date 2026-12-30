@@ -107,7 +107,7 @@ export default function Home() {
             <li><a className="hover:text-white transition-colors" href="#about">About</a></li>
             <li><a className="hover:text-white transition-colors" href="#skills">Skills</a></li>
             <li><a className="hover:text-white transition-colors" href="#projects">Projects</a></li>
-            <li><a className="hover:text-white transition-colors" href="https://www.dropbox.com/scl/fi/xo1emy32j5cpaoo2ws7cf/Aneesha_Rangan_CV-2026.pdf?rlkey=bah4vmjti7p1yr38iq4ibrykn&st=4ye83duc&dl=0" target='_blank'>Cv</a></li>
+            <li><a className="hover:text-white transition-colors" href="https://www.dropbox.com/scl/fi/hiq8vw9fsf5qfnc63dsgu/Aneesha_Rangan_2026.pdf?rlkey=l1ntrncb8jugfihphjsg0x3ww&st=zuuiqap4&dl=0" target='_blank'>Cv</a></li>
           </ul>
           <a href="#contact" className="b-edge border text-sm px-4 py-1.5 rounded-full btn-ghost">Contact</a>
         </nav>
